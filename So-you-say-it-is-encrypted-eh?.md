@@ -29,6 +29,8 @@ $ hexdump -C test.db | head -n 20
 tasdik at Acer in ~/Dropbox/dabble/sqlite3 on master
 ```
 
+I can see the whole schema table!
+
 **With encryption**
 
 ```sh
@@ -59,3 +61,5 @@ $ hexdump -C diary.db | head -n 20
 tasdik at Acer in ~/.tnote
 $
 ```
+
+Nothing to interpret instead of garble!
