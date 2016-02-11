@@ -1,6 +1,8 @@
-As I said the database is encrypted(in the case of linux systems)
+As I said the database is encrypted(in the case of `linux` systems)
 
 Motivation?
+
+I am taking a random database file called `test.db` which uses `sqlite3` as the database engine. Doing a `hexdump` over it
 
 ```sh
 tasdik at Acer in ~/Dropbox/dabble/sqlite3 on master
@@ -29,9 +31,11 @@ $ hexdump -C test.db | head -n 20
 tasdik at Acer in ~/Dropbox/dabble/sqlite3 on master
 ```
 
-I can see the whole schema table!
+I can see the whole darn schema table!
 
 **With encryption**
+
+Now on the other end, let's do the same for the database file `tnote` uses to store your notes
 
 ```sh
 (tnote)
